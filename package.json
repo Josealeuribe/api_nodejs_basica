@@ -1,0 +1,20 @@
+{
+  "name": "api_vmanage",
+  "version": "1.0.0",
+  "description": "api para conectar con typescript ",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "node",
+    "js"
+  ],
+  "author": "jose",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  }
+}
